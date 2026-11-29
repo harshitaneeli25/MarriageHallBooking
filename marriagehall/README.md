@@ -359,3 +359,29 @@ List<MarriageHallBooking> findConflictingBookings(
 
 ---
 **Prepared for Alva's Institute of Engineering and Technology (AIET)**
+
+outputlink:- http://localhost:8080/
+<img width="652" height="726" alt="image" src="https://github.com/user-attachments/assets/d89a57e2-a463-4854-833a-04b4552d5f7b" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
