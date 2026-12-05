@@ -363,39 +363,4 @@ List<MarriageHallBooking> findConflictingBookings(
 outputlink:- http://localhost:8081/
 <img width="652" height="726" alt="image" src="https://github.com/user-attachments/assets/d89a57e2-a463-4854-833a-04b4552d5f7b" />
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-outputlink:-  (http://localhost:8081/)
-
-
-
-
-
-
-
-
-
-<img width="731" height="692" alt="Screenshot 2026-11-29 214224" src="https://github.com/user-attachments/assets/3c6c36a8-1ed1-4120-9448-71ef1cd30225" />
-
-
-
 https://marriagehallmanagement80-production.up.railway.app
