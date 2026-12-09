@@ -362,5 +362,8 @@ List<MarriageHallBooking> findConflictingBookings(
 
 outputlink:- http://localhost:8081/
 <img width="652" height="726" alt="image" src="https://github.com/user-attachments/assets/d89a57e2-a463-4854-833a-04b4552d5f7b" />
+https://springbootmarriagebookingmanagementsystem-production-94c8e33e.up.railway.app/api/v1/hall-bookings
+<img width="861" height="896" alt="image" src="https://github.com/user-attachments/assets/39f31b87-a3b4-4a4d-b80f-dbef1d5602e6" />
+
 
 https://marriagehallmanagement80-production.up.railway.app
