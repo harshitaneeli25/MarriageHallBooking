@@ -362,6 +362,9 @@ List<MarriageHallBooking> findConflictingBookings(
 
 outputlink:- http://localhost:8081/
 <img width="652" height="726" alt="image" src="https://github.com/user-attachments/assets/d89a57e2-a463-4854-833a-04b4552d5f7b" />
+<img width="1595" height="382" alt="image" src="https://github.com/user-attachments/assets/d98ca3e0-0257-4883-95cf-61c05d804081" />
+<img width="1637" height="585" alt="image" src="https://github.com/user-attachments/assets/0ee902c9-1fe9-4917-8595-a91e250395e9" />
+
 
 
 
